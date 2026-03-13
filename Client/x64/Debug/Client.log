@@ -1,0 +1,3 @@
+﻿  Client.cpp
+D:\СИСТЕМНОЕ\pract12_sistem\Client\Client.cpp(34,13): warning C4551: в вызове функции отсутствует список аргументов
+  Client.vcxproj -> D:\СИСТЕМНОЕ\pract12_sistem\x64\Debug\Client.exe
